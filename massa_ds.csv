@@ -1,0 +1,69 @@
+﻿kode_gejala,nama_gejala,himpunan_diagnosis,jumlah_diagnosis,massa_himpunan,massa_theta,status_bobot,sumber_bobot,dasar_bobot,catatan
+G001,Bercak cokelat kemerahan di daun,P01,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G002,Bercak dominan pada sisi bawah daun,P01,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G003,Bercak menyebar dari daun bawah ke daun muda,P01,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G004,Bercak hijau pucat pada daun,P02,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G005,Tonjolan kecil cokelat muda atau putih pada daun,P02,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G006,Daun berlubang akibat jaringan robek,P02,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G007,Daun gugur pada infeksi berat,P02,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G008,Bercak cokelat kehitaman tidak beraturan pada polong,P03,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G009,Tulang daun bawah menebal kecokelatan,P03,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G010,Titik hitam berduri pada batang,P03,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G011,Perkecambahan terganggu,P03,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G012,Bercak bulat putih kekuningan pada bawah daun,P04,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G013,Daun kaku atau bentuknya berubah,P04,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G014,Miselium dan konidium pada sisi bawah daun saat dingin,P04,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G015,Daun rontok,P04,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G016,Bercak merah kecokelatan,P05,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G017,Pola cincin konsentris seperti sasaran tembak,P05,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G018,"Bercak dapat muncul pada daun, batang atau polong",P05,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G019,Busuk dekat akar pada bibit,P06,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G020,Bibit rebah dan mati,P06,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G021,Hawar dari bawah ke atas,P06,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G022,Daun saling melekat oleh miselium saat lembap,P06,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G023,Tanaman layu mendadak,P07,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G024,Pangkal batang berubah dari cokelat muda ke gelap,P07,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G025,Miselium putih di pangkal batang,P07,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G026,Sklerotia bulat kecokelatan,P07,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G027,Daun berwarna ungu kemerahan,P08,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G028,Daun terasa kasar dan kaku,P08,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G029,Bercak daun menyudut atau tidak teratur,P08,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G030,Biji bernoda ungu,P08,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G031,Tulang daun muda tampak kurang jernih,P09,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G032,Daun berkerut,P09,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G033,Mosaik hijau gelap sepanjang tulang daun,P09,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G034,Tepi daun mengalami klorosis,P09,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G035,Biji berukuran kecil,P09,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G036,Bercak daun bersudut yang berubah dari kuning ke cokelat,P10,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G037,Pusat bercak gelap dan kering dengan halo kekuningan,P10,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G038,Daun robek atau berlubang,P10,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G039,Biji keriput dan berubah warna,P10,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G040,Daun tua tersisa tulangnya,H01,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G041,Daun tampak putih karena epidermis dimakan,H01,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G042,Polong atau daun muda termakan,H01,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G043,Daun tergulung dan saling melekat,H02,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G044,Ulat atau kotoran gelap di dalam gulungan,H02,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G045,Tulang daun tersisa dalam gulungan,H02,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G046,Bintik putih pada kotiledon atau daun pertama/kedua,H03,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G047,Gerekan melengkung di bawah kulit batang,H03,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G048,Tanaman mengering atau mati,H03,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G049,Lubang gerekan bundar pada polong,H04,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G050,Satu atau dua lubang pada polong,H04,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G051,Biji digerek dari dalam polong,H04,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G052,Embun madu pada tanaman,H05,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G053,Lapisan jelaga hitam pada daun,H05,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G054,Nimfa pipih di sisi bawah daun,H05,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G055,Daun berlubang,H06,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G056,Polong muda terluka,H06,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G057,Kulit polong tua termakan,H06,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G058,Kumbang hitam mengilap berbentuk kubah,H06,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G059,Ulat memasukkan kepala dan sebagian tubuh ke polong,H07,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G060,Bunga termakan,H07,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G061,Polong muda dan biji termakan,H07,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G062,Polong dan biji mengempis,H08|H09|H10,3,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G063,Kepik dewasa berwarna hijau,H08,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G064,Kerusakan biji akibat pengisapan,H08,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G065,Kepik dewasa berwarna cokelat,H09,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G066,Polong mengering atau gugur,H09,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G067,Kepik dewasa hijau dengan garis melintang pada leher,H10,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.
+G068,Polong hampa,H10,1,0.5,0.5,Estimasi pengembang,HEUR-DS-01,"Massa 0,5 untuk himpunan relasi; sisanya untuk THETA (20 target).",Belum terkalibrasi; hipotesis satu penyebab utama.

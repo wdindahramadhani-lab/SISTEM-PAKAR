@@ -1,0 +1,15 @@
+﻿parameter,nilai,catatan
+Versi,2.0,Snapshot basis pengetahuan; v1 tidak diubah
+Metode akuisisi,Studi literatur,Tidak ada wawancara pakar
+Minimum gejala FC,2,Kandidat jika satu aturan pasangan terpenuhi; gejala tidak dipilih = tidak diketahui
+CF estimasi tunggal,0.6,Satu relasi berdasarkan teks yang sama; bukan kekhasan ilmiah
+CF estimasi bersama,0.4,Lebih dari satu relasi berdasarkan teks sama
+BPA estimasi,0.5,"Nilai awal tetap, tidak berasal dari CF; sisa untuk THETA"
+THETA,P01|P02|P03|P04|P05|P06|P07|P08|P09|P10|H01|H02|H03|H04|H05|H06|H07|H08|H09|H10,Seluruh 20 diagnosis; jangan disempitkan otomatis oleh FC
+CF user,0–1,0 = tidak mendukung; tidak tahu = abaikan; kombinasi positif; nilai ilustratif
+Diskonto DS,m(A)=r×m0(A); m(THETA)=1−m(A),"r=keyakinan pengguna, asumsi prototipe"
+Konflik DS,K=1 → tidak dapat dikombinasi,"Jika konflik tinggi atau bukti ambigu, minta gejala tambahan; ambang belum ditetapkan"
+Integrasi CF–DS,Belum ditetapkan,CF dan DS paralel; jangan merata-ratakan atau mengalikan
+Asumsi hipotesis,Satu penyebab utama,Infeksi/hama serentak dan diagnosis di luar cakupan belum dimodelkan
+Kebijakan obat,Referensi historis,Tidak untuk instruksi dosis; verifikasi registrasi dan label sebelum penggunaan
+Analisis sensitivitas,Uji bobot secara terpisah,"Misal variasi ±0,1 atau ±0,2; gunakan kasus independen berlabel jika tersedia"

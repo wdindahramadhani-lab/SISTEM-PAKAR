@@ -1,0 +1,8 @@
+﻿kode_sumber,referensi,url,peran,status_verifikasi
+S01,"Marwoto, Hardaningsih & Taufiq (2017)",https://repository.pertanian.go.id/server/api/core/bitstreams/54e61b6e-f644-4b4d-a344-9a6d54947a50/content,Warisan v1.0; cakupan sumber per diagnosis,Perlu audit halaman untuk setiap relasi
+S02,Astuti dkk. (2016),https://media.neliti.com/media/publications/69808-ID-rancang-bangun-sistem-pakar-penanggulang.pdf,Warisan v1.0; cakupan sumber per diagnosis,Perlu audit halaman untuk setiap relasi
+S03,Asnunun & Kartika (2020),https://jurnal.polinema.ac.id/index.php/jip/article/download/2621/2067/7647,Gejala dan CF sekunder,"PDF diperiksa hlm. 65–66, 70; contoh perhitungan tidak konsisten"
+S04,"Inayati & Yusnawan, Identifikasi Penyakit Utama dan Cara Pengendalian",https://kikp-pertanian.id/bpsipemanis/uploaded_files/temporary/DigitalCollection/NzQ5NGZmMmU4M2U4ODMxNzE5NmFhYjY3MzRiZmRhOWRkMzZjMDYyYg%3D%3D.pdf,Warisan v1.0; cakupan sumber per diagnosis,Perlu audit halaman untuk setiap relasi
+S05,Roja (2012),https://repository.pertanian.go.id/server/api/core/bitstreams/e1ea1f76-d386-4c32-bfdd-6f416bbdd532/content,"Hama, pengendalian, contoh CF aturan",PDF diperiksa hlm. 16; CF aturan tidak diturunkan ke gejala
+S06,Ginting & Sindar (2018),https://download.garuda.kemdikbud.go.id/article.php?article=2974700&title=Sistem+Pakar+Diagnosa+Penyakit+Kacang+Kedelai+Menggunakan+Metode+Certainty+Factor&val=26599,Kandidat MB/MD,Teks PDF diperiksa; tangkapan halaman gagal; belum dipetakan
+S07,Farisi & Djuniadi (2014),https://journal.unnes.ac.id/sju/edukom/article/view/4122,Kandidat bobot,Halaman jurnal tersedia; PDF gagal diakses

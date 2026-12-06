@@ -1,0 +1,21 @@
+﻿kode_diagnosis,kategori,nama_diagnosis,nama_ilmiah_penyebab
+P01,Penyakit,Karat daun,Phakopsora pachyrhizi
+P02,Penyakit,Pustul bakteri,Xanthomonas axonopodis pv. glycines
+P03,Penyakit,Antraknosa,Colletotrichum dematium var. truncatum; C. destructivum (nama dalam sumber)
+P04,Penyakit,Embun bulu (downy mildew),Peronospora manshurica
+P05,Penyakit,Bercak target,Corynespora cassiicola
+P06,Penyakit,Busuk Rhizoctonia / rebah kecambah,Rhizoctonia solani
+P07,Penyakit,Hawar batang / busuk pangkal batang,Sclerotium rolfsii
+P08,Penyakit,Hawar Cercospora / bercak biji ungu,Cercospora kikuchii
+P09,Penyakit,Virus mosaik kedelai (SMV),Soybean mosaic virus
+P10,Penyakit,Hawar bakteri,Pseudomonas syringae pv. glycinea
+H01,Hama,Ulat grayak,Spodoptera litura
+H02,Hama,Ulat penggulung daun,Omiodes indicata (sin. Lamprosema indicata)
+H03,Hama,Lalat bibit kacang,Ophiomyia phaseoli
+H04,Hama,Penggerek polong,Etiella spp.
+H05,Hama,Kutu kebul,Bemisia tabaci
+H06,Hama,Kumbang kedelai,Phaedonia inclusa
+H07,Hama,Ulat pemakan polong,Helicoverpa armigera
+H08,Hama,Kepik hijau,Nezara viridula
+H09,Hama,Kepik cokelat / kepik polong,Riptortus linearis
+H10,Hama,Kepik hijau pucat / kepik bergaris,Piezodorus hybneri (menurut Marwoto dkk. 2017)

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sistem Pakar Kedelai</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar (diisi otomatis oleh script) -->
+<nav id="nav"></nav>
+
+<main>
+
+  <!-- BERANDA -->
+  <section class="page on" id="p-beranda">
+    <div class="hero">
+      <h1>Sistem Pakar Diagnosa Penyakit dan Hama pada Kacang Kedelai Menggunakan Metode Forward Chaining dan Certainty Factor</h1>
+      <b>BERBASIS WEB</b><br>
+      <button class="btn light" onclick="go('konsultasi')">Mulai Konsultasi ➜</button>
+    </div>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <!-- KONSULTASI -->
+  <section class="page" id="p-konsultasi">
+    <h2 class="t">Konsultasi</h2>
+    <div class="card">
+      <div class="grid2">
+        <div>
+          <b>1. Pilih gejala</b>
+          <input type="text" id="gcari" placeholder="🔍 Cari gejala…" style="margin-top:6px">
+          <div class="gl" id="glist"></div>
+        </div>
+        <div>
+          <b>2. Keyakinan (0–1)</b>
+          <div id="gsel"><p class="it">Belum ada gejala dipilih.</p></div>
+          <button class="btn" style="width:100%;margin-top:10px" onclick="proses()">🔍 Proses Konsultasi</button>
+        </div>
+      </div>
+      <div id="hasil"></div>
+    </div>
+  </section>
+
+  <!-- HAMA DAN PENYAKIT -->
+  <section class="page" id="p-hp">
+    <h2 class="t">Hama dan Penyakit</h2>
+    <div class="card">
+      <div class="warn">Bahan aktif = referensi historis literatur, <b>bukan instruksi dosis</b>. Verifikasi izin edar &amp; label produk sebelum penggunaan.</div>
+      <input type="text" placeholder="🔍 Pencarian…" oninput="tHP(this.value)">
+      <div class="scroll" id="thp"></div>
+    </div>
+  </section>
+
+  <!-- GEJALA -->
+  <section class="page" id="p-gejala">
+    <h2 class="t">Gejala</h2>
+    <div class="card">
+      <input type="text" placeholder="🔍 Pencarian…" oninput="tGJ(this.value)">
+      <div class="scroll" id="tgj"></div>
+    </div>
+  </section>
+
+  <!-- ATURAN -->
+  <section class="page" id="p-aturan">
+    <h2 class="t">Aturan</h2>
+    <div class="card">
+      <input type="text" placeholder="🔍 Pencarian…" oninput="tAR(this.value)">
+      <div class="scroll" id="tar"></div>
+    </div>
+  </section>
+
+</main>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,279 @@
+/* ==========================================================
+   1. CSS (tampilan)
+   Taruh gambar 'kedelai.jpg' di folder yang sama untuk latar hero.
+   ========================================================== */
+* {
+  box-sizing:border-box;
+}
+body {
+  margin:0;
+  font-family:Segoe UI,Arial,sans-serif;
+  background:#eef2e4;
+  color:#222;
+}
+nav {
+  background:#3f5410;
+  display:flex;
+  flex-wrap:wrap;
+  gap:2px;
+  padding:0 12px;
+  position:sticky;
+  top:0;
+  z-index:9;
+}
+nav button {
+  background:none;
+  border:0;
+  color:#e8f0cf;
+  font-weight:700;
+  padding:14px 16px;
+  cursor:pointer;
+  font-size:.9rem;
+}
+nav button:hover {
+  background:#5f7a1a;
+}
+nav button.on {
+  background:#8db02f;
+  color:#1d2a05;
+}
+.hero {
+  background:linear-gradient(rgba(20,40,5,.55),rgba(20,40,5,.65)),url(kedelai.jpg),linear-gradient(120deg,#3f5410,#8db02f);
+  background-size:cover;
+  background-position:center;
+  color:#fff;
+  text-align:center;
+  padding:90px 20px;
+}
+.hero h1 {
+  max-width:900px;
+  margin:0 auto 12px;
+  font-size:1.8rem;
+  text-transform:uppercase;
+  text-shadow:0 2px 6px #000a;
+}
+.btn {
+  background:#5f7a1a;
+  color:#fff;
+  border:0;
+  padding:10px 22px;
+  border-radius:6px;
+  font-weight:700;
+  cursor:pointer;
+  font-size:.95rem;
+}
+.btn:hover {
+  background:#3f5410;
+}
+.btn.red {
+  background:#dc2626;
+}
+.btn.light {
+  background:#fff;
+  color:#3f5410;
+  border:1px solid #fff;
+  margin-top:20px;
+}
+main {
+  max-width:1180px;
+  margin:0 auto;
+  padding:18px;
+}
+.page {
+  display:none;
+}
+.page.on {
+  display:block;
+}
+h2.t {
+  background:#5f7a1a;
+  color:#fff;
+  text-align:center;
+  margin:0;
+  padding:10px;
+  border-radius:6px 6px 0 0;
+}
+.card {
+  background:#fff;
+  border-radius:0 0 8px 8px;
+  padding:14px;
+  box-shadow:0 4px 12px #0002;
+  overflow:auto;
+}
+.stats {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+  gap:12px;
+  margin:18px 0;
+}
+.stat {
+  border-radius:14px;
+  padding:16px;
+  color:#fff;
+  text-align:center;
+  box-shadow:0 6px 14px #0002;
+}
+.stat b {
+  font-size:2rem;
+  display:block;
+}
+.s1 {
+  background:linear-gradient(to right,#14532d,#22a55b);
+}
+.s2 {
+  background:linear-gradient(to right,#166534,#4cb86a);
+}
+.s3 {
+  background:linear-gradient(to right,#2f7d32,#7cc66a);
+}
+.s4 {
+  background:linear-gradient(to right,#3f8f3a,#9bd77a);
+}
+.s5 {
+  background:linear-gradient(to right,#5aa13f,#b7e08f);
+}
+table {
+  width:100%;
+  border-collapse:collapse;
+  font-size:.83rem;
+}
+th {
+  background:#1f2937;
+  color:#fff;
+  text-align:left;
+  padding:8px;
+  position:sticky;
+  top:0;
+}
+td {
+  border-bottom:1px solid #e5e7eb;
+  padding:8px;
+  vertical-align:top;
+}
+tr:nth-child(even) td {
+  background:#f7f9f2;
+}
+.bl {
+  color:#2563eb;
+}
+.rd {
+  color:#dc2626;
+}
+.it {
+  font-style:italic;
+  color:#666;
+  font-size:.78rem;
+}
+.scroll {
+  max-height:560px;
+  overflow:auto;
+}
+input,select {
+  padding:8px 10px;
+  border:1px solid #bbb;
+  border-radius:6px;
+  font-size:.9rem;
+}
+input[type=text],input[type=password] {
+  width:100%;
+}
+.row {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+.grid2 {
+  display:grid;
+  grid-template-columns:1fr 1.2fr;
+  gap:18px;
+}
+@media(max-width:800px) {
+  .row,.grid2 {
+    grid-template-columns:1fr;
+  }
+  .hero h1 {
+    font-size:1.2rem;
+  }
+}
+.gl {
+  max-height:340px;
+  overflow:auto;
+  border:1px solid #ddd;
+  border-radius:8px;
+  margin-top:8px;
+}
+.gl label {
+  display:flex;
+  gap:8px;
+  padding:7px 10px;
+  border-bottom:1px solid #eee;
+  cursor:pointer;
+  font-size:.86rem;
+}
+.gl label:hover {
+  background:#eef5d5;
+}
+.sl {
+  background:#f4f8e6;
+  border-radius:8px;
+  padding:8px 10px;
+  margin:6px 0;
+  font-size:.85rem;
+}
+.sl input {
+  width:100%;
+}
+.res {
+  border-radius:12px;
+  color:#fff;
+  padding:10px 14px;
+  margin:7px 0;
+  box-shadow:0 3px 8px #0002;
+}
+.res b {
+  font-size:1rem;
+}
+.bar {
+  background:#ffffff55;
+  border-radius:99px;
+  height:8px;
+  margin-top:6px;
+}
+.bar i {
+  display:block;
+  height:8px;
+  border-radius:99px;
+  background:#fff;
+}
+.warn {
+  border-left:6px solid #f5b700;
+  background:#fff7d6;
+  padding:10px 14px;
+  border-radius:8px;
+  margin:10px 0;
+  font-size:.85rem;
+}
+.tabs2 {
+  display:flex;
+  gap:6px;
+  margin:12px 0;
+}
+.tabs2 button {
+  flex:1;
+  padding:8px;
+  border:0;
+  border-radius:6px;
+  background:#dfe9bd;
+  cursor:pointer;
+  font-weight:700;
+}
+.tabs2 button.on {
+  background:#5f7a1a;
+  color:#fff;
+}
+.tp {
+  display:none;
+}
+.tp.on {
+  display:block;
+}

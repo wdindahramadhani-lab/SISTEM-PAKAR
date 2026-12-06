@@ -1,0 +1,69 @@
+﻿kode_gejala,nama_gejala,jumlah_diagnosis,himpunan_diagnosis,catatan_normalisasi
+G001,Bercak cokelat kemerahan di daun,1,P01,Teks sama digabung; sinonim belum digabung
+G002,Bercak dominan pada sisi bawah daun,1,P01,Teks sama digabung; sinonim belum digabung
+G003,Bercak menyebar dari daun bawah ke daun muda,1,P01,Teks sama digabung; sinonim belum digabung
+G004,Bercak hijau pucat pada daun,1,P02,Teks sama digabung; sinonim belum digabung
+G005,Tonjolan kecil cokelat muda atau putih pada daun,1,P02,Teks sama digabung; sinonim belum digabung
+G006,Daun berlubang akibat jaringan robek,1,P02,Teks sama digabung; sinonim belum digabung
+G007,Daun gugur pada infeksi berat,1,P02,Teks sama digabung; sinonim belum digabung
+G008,Bercak cokelat kehitaman tidak beraturan pada polong,1,P03,Teks sama digabung; sinonim belum digabung
+G009,Tulang daun bawah menebal kecokelatan,1,P03,Teks sama digabung; sinonim belum digabung
+G010,Titik hitam berduri pada batang,1,P03,Teks sama digabung; sinonim belum digabung
+G011,Perkecambahan terganggu,1,P03,Teks sama digabung; sinonim belum digabung
+G012,Bercak bulat putih kekuningan pada bawah daun,1,P04,Teks sama digabung; sinonim belum digabung
+G013,Daun kaku atau bentuknya berubah,1,P04,Teks sama digabung; sinonim belum digabung
+G014,Miselium dan konidium pada sisi bawah daun saat dingin,1,P04,Teks sama digabung; sinonim belum digabung
+G015,Daun rontok,1,P04,Teks sama digabung; sinonim belum digabung
+G016,Bercak merah kecokelatan,1,P05,Teks sama digabung; sinonim belum digabung
+G017,Pola cincin konsentris seperti sasaran tembak,1,P05,Teks sama digabung; sinonim belum digabung
+G018,"Bercak dapat muncul pada daun, batang atau polong",1,P05,Teks sama digabung; sinonim belum digabung
+G019,Busuk dekat akar pada bibit,1,P06,Teks sama digabung; sinonim belum digabung
+G020,Bibit rebah dan mati,1,P06,Teks sama digabung; sinonim belum digabung
+G021,Hawar dari bawah ke atas,1,P06,Teks sama digabung; sinonim belum digabung
+G022,Daun saling melekat oleh miselium saat lembap,1,P06,Teks sama digabung; sinonim belum digabung
+G023,Tanaman layu mendadak,1,P07,Teks sama digabung; sinonim belum digabung
+G024,Pangkal batang berubah dari cokelat muda ke gelap,1,P07,Teks sama digabung; sinonim belum digabung
+G025,Miselium putih di pangkal batang,1,P07,Teks sama digabung; sinonim belum digabung
+G026,Sklerotia bulat kecokelatan,1,P07,Teks sama digabung; sinonim belum digabung
+G027,Daun berwarna ungu kemerahan,1,P08,Teks sama digabung; sinonim belum digabung
+G028,Daun terasa kasar dan kaku,1,P08,Teks sama digabung; sinonim belum digabung
+G029,Bercak daun menyudut atau tidak teratur,1,P08,Teks sama digabung; sinonim belum digabung
+G030,Biji bernoda ungu,1,P08,Teks sama digabung; sinonim belum digabung
+G031,Tulang daun muda tampak kurang jernih,1,P09,Teks sama digabung; sinonim belum digabung
+G032,Daun berkerut,1,P09,Teks sama digabung; sinonim belum digabung
+G033,Mosaik hijau gelap sepanjang tulang daun,1,P09,Teks sama digabung; sinonim belum digabung
+G034,Tepi daun mengalami klorosis,1,P09,Teks sama digabung; sinonim belum digabung
+G035,Biji berukuran kecil,1,P09,Teks sama digabung; sinonim belum digabung
+G036,Bercak daun bersudut yang berubah dari kuning ke cokelat,1,P10,Teks sama digabung; sinonim belum digabung
+G037,Pusat bercak gelap dan kering dengan halo kekuningan,1,P10,Teks sama digabung; sinonim belum digabung
+G038,Daun robek atau berlubang,1,P10,Teks sama digabung; sinonim belum digabung
+G039,Biji keriput dan berubah warna,1,P10,Teks sama digabung; sinonim belum digabung
+G040,Daun tua tersisa tulangnya,1,H01,Teks sama digabung; sinonim belum digabung
+G041,Daun tampak putih karena epidermis dimakan,1,H01,Teks sama digabung; sinonim belum digabung
+G042,Polong atau daun muda termakan,1,H01,Teks sama digabung; sinonim belum digabung
+G043,Daun tergulung dan saling melekat,1,H02,Teks sama digabung; sinonim belum digabung
+G044,Ulat atau kotoran gelap di dalam gulungan,1,H02,Teks sama digabung; sinonim belum digabung
+G045,Tulang daun tersisa dalam gulungan,1,H02,Teks sama digabung; sinonim belum digabung
+G046,Bintik putih pada kotiledon atau daun pertama/kedua,1,H03,Teks sama digabung; sinonim belum digabung
+G047,Gerekan melengkung di bawah kulit batang,1,H03,Teks sama digabung; sinonim belum digabung
+G048,Tanaman mengering atau mati,1,H03,Teks sama digabung; sinonim belum digabung
+G049,Lubang gerekan bundar pada polong,1,H04,Teks sama digabung; sinonim belum digabung
+G050,Satu atau dua lubang pada polong,1,H04,Teks sama digabung; sinonim belum digabung
+G051,Biji digerek dari dalam polong,1,H04,Teks sama digabung; sinonim belum digabung
+G052,Embun madu pada tanaman,1,H05,Teks sama digabung; sinonim belum digabung
+G053,Lapisan jelaga hitam pada daun,1,H05,Teks sama digabung; sinonim belum digabung
+G054,Nimfa pipih di sisi bawah daun,1,H05,Teks sama digabung; sinonim belum digabung
+G055,Daun berlubang,1,H06,Teks sama digabung; sinonim belum digabung
+G056,Polong muda terluka,1,H06,Teks sama digabung; sinonim belum digabung
+G057,Kulit polong tua termakan,1,H06,Teks sama digabung; sinonim belum digabung
+G058,Kumbang hitam mengilap berbentuk kubah,1,H06,Teks sama digabung; sinonim belum digabung
+G059,Ulat memasukkan kepala dan sebagian tubuh ke polong,1,H07,Teks sama digabung; sinonim belum digabung
+G060,Bunga termakan,1,H07,Teks sama digabung; sinonim belum digabung
+G061,Polong muda dan biji termakan,1,H07,Teks sama digabung; sinonim belum digabung
+G062,Polong dan biji mengempis,3,H08|H09|H10,Teks sama digabung; sinonim belum digabung
+G063,Kepik dewasa berwarna hijau,1,H08,Teks sama digabung; sinonim belum digabung
+G064,Kerusakan biji akibat pengisapan,1,H08,Teks sama digabung; sinonim belum digabung
+G065,Kepik dewasa berwarna cokelat,1,H09,Teks sama digabung; sinonim belum digabung
+G066,Polong mengering atau gugur,1,H09,Teks sama digabung; sinonim belum digabung
+G067,Kepik dewasa hijau dengan garis melintang pada leher,1,H10,Teks sama digabung; sinonim belum digabung
+G068,Polong hampa,1,H10,Teks sama digabung; sinonim belum digabung
